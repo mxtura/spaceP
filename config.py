@@ -1,7 +1,7 @@
 import os
 
 # Замените 'YOUR_BOT_TOKEN' на токен вашего бота
-API_TOKEN = '7386973554:AAH3VAP9AW0URsm9n_vCyrfjIzt9LOo-9Vw'
+API_TOKEN = 'YOUR_BOT_TOKEN'
 
 # Ссылки на камеры
 #WARNING: названия камер должны совпадать с соответствующими файлами из:
